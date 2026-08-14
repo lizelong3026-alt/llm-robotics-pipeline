@@ -1,0 +1,27 @@
+# 大文件目录
+models/
+data/
+profiler_logs/
+*.pt
+*.bin
+*.safetensors
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 训练输出
+runs/
+wandb/
+
+# 虚拟环境
+env/
+venv/
+
+# IDE 配置
+.vscode/
+.idea/
+
+# 其他
+.DS_Store
